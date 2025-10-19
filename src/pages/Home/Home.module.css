@@ -1,0 +1,9 @@
+.container {
+  display: grid;
+  gap: 16px;
+}
+
+.list {
+  margin: 0;
+  padding-left: 18px;
+}

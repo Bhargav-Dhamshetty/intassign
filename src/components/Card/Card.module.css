@@ -1,0 +1,14 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  overflow: hidden;
+}
+
+.header { padding: 16px 16px 0; }
+.content { padding: 16px; }
+.footer { padding: 0 16px 16px; display: flex; gap: 8px; }
+
+.title { font-size: 18px; margin: 0; }
+.subtitle { margin: 6px 0 0; color: var(--text-secondary); }
